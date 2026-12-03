@@ -1,6 +1,10 @@
-# Homebrew tap for Seek
+# Homebrew tap
 
-Install [Seek](https://github.com/dusrdev/Seek) on macOS 14 Sonoma or later or on Linux with glibc 2.34 or later. The formula uses the native release for ARM64 or x86-64 on either platform.
+Homebrew formulae maintained by `dusrdev`.
+
+## Seek
+
+Seek is a fast filesystem path searcher. The formula supports ARM64 and x86-64 on macOS 14 Sonoma or later and Linux with glibc 2.34 or later. [Seek project and documentation](https://github.com/dusrdev/Seek)
 
 ```sh
 brew install dusrdev/tap/seek
